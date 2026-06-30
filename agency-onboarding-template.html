@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Welcome to the Next Generation of the Web</title>
+<style type="text/css">
+  /* Reset styles */
+  body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+  img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+  table { border-collapse: collapse !important; }
+  body { height: 100% !important; margin: 0 !important; padding: 0 !important; width: 100% !important; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+  
+  /* Shared Styles */
+  .btn { display: inline-block; padding: 14px 30px; background-color: #3A56E4 !important; color: #FFFFFF !important; text-decoration: none; font-weight: 600; border-radius: 6px; font-size: 14px; letter-spacing: 0.5px; }
+  .accent-text { color: #3A56E4 !important; }
+  
+  /* Dark Mode Overrides */
+  @media (prefers-color-scheme: dark) {
+    body, .email-bg { background-color: #05050A !important; }
+    .container-bg { background-color: #0A0A12 !important; }
+    .border-color { border-color: #1F1F2E !important; }
+    .text-main { color: #FFFFFF !important; }
+    .text-muted { color: #8A8A9E !important; }
+    .card-bg { background-color: #12121A !important; }
+    .footer-bg { background-color: #05050A !important; }
+    .logo-text { color: #FFFFFF !important; }
+    .hero-overlay { background-color: rgba(10, 10, 18, 0.75) !important; }
+  }
+
+  /* Outlook Dark Mode Overrides */
+  [data-ogsb] body, [data-ogsb] .email-bg { background-color: #05050A !important; }
+  [data-ogsb] .container-bg { background-color: #0A0A12 !important; }
+  [data-ogsb] .border-color, [data-ogsc] .border-color { border-color: #1F1F2E !important; }
+  [data-ogsc] .text-main { color: #FFFFFF !important; }
+  [data-ogsc] .text-muted { color: #8A8A9E !important; }
+  [data-ogsb] .card-bg { background-color: #12121A !important; }
+  [data-ogsb] .footer-bg { background-color: #05050A !important; }
+  [data-ogsc] .logo-text { color: #FFFFFF !important; }
+  [data-ogsb] .hero-overlay { background-color: rgba(10, 10, 18, 0.75) !important; }
+
+  /* Responsive */
+  @media screen and (max-width: 600px) {
+    .container { width: 100% !important; max-width: 100% !important; }
+    .mobile-block { display: block !important; width: 100% !important; padding-bottom: 20px !important; }
+    .hero-text { padding: 40px 20px !important; text-align: center !important; }
+    .step-card { display: block !important; width: 100% !important; margin-bottom: 15px !important; }
+    .header-logo { text-align: center !important; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<!-- Default to Light Mode inline styles for email client compatibility -->
+<body class="email-bg" style="margin: 0 !important; padding: 0 !important; background-color: #F4F5F7;">
+
+<!-- Preheader Text (Hidden) -->
+<div style="display: none; font-size: 1px; color: #F4F5F7; line-height: 1px; font-family: sans-serif; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">
+  Welcome to our ecosystem! We've received your payment and are ready to start engineering the next generation of the web for you.
+</div>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td align="center" class="email-bg" style="padding: 40px 0; background-color: #F4F5F7;">
+      <!-- MAIN CONTAINER -->
+      <table border="0" cellpadding="0" cellspacing="0" width="600" class="container container-bg border-color" style="background-color: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
+        
+        <!-- HEADER -->
+        <tr>
+          <td align="center" class="border-color" style="padding: 30px 40px; border-bottom: 1px solid #E5E7EB;">
+            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" class="header-logo">
+                  <!-- Text logo acting as a placeholder -->
+                  <a href="#" class="logo-text text-main" style="text-decoration: none; color: #111827; font-size: 20px; font-weight: 800; letter-spacing: -0.5px;">
+                    NEXUS<span class="accent-text" style="color: #3A56E4;">WEB</span>
+                  </a>
+                </td>
+                <td align="right" class="mobile-block text-muted" style="color: #6B7280; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">
+                  Client Onboarding
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- HERO SECTION -->
+        <tr>
+          <td align="center" class="container-bg" style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=600&h=300'); background-size: cover; background-position: center; background-color: #FFFFFF;">
+            <!-- Dark overlay (Hardcoded to dark for hero readability over image, but adapts slightly if needed) -->
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="hero-overlay" style="background-color: rgba(17, 24, 39, 0.65);">
+              <tr>
+                <td align="center" class="hero-text" style="padding: 60px 40px;">
+                  <p class="accent-text" style="color: #3A56E4; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 15px 0; font-size: 12px;">Welcome Aboard</p>
+                  <h1 style="color: #FFFFFF; font-size: 36px; line-height: 1.2; margin: 0 0 20px 0; font-weight: 800; letter-spacing: -1px;">Engineering the Next<br>Generation of the Web</h1>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- MAIN BODY -->
+        <tr>
+          <td align="left" style="padding: 40px;">
+            <p class="text-main" style="color: #111827; font-size: 18px; margin: 0 0 20px 0; font-weight: 600;">Hi [Client Name],</p>
+            <p class="text-muted" style="color: #4B5563; font-size: 16px; line-height: 1.7; margin: 0 0 20px 0;">
+              Welcome to our ecosystem! We are absolutely thrilled to partner with you and bring your digital vision to life. 
+            </p>
+            <p class="text-muted" style="color: #4B5563; font-size: 16px; line-height: 1.7; margin: 0 0 30px 0;">
+              This email confirms that we've successfully received your signed agreement and initial payment. Our team is already gearing up, and we are ready to move beyond the template and engineer something truly cinematic for your brand.
+            </p>
+
+            <!-- STATS ROW -->
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" class="border-color" style="margin-bottom: 40px; border-top: 1px solid #E5E7EB; border-bottom: 1px solid #E5E7EB; padding: 20px 0;">
+              <tr>
+                <td align="center" width="33%">
+                  <h3 class="text-main" style="color: #111827; margin: 0 0 5px 0; font-size: 24px; font-weight: 800;">Phase 1</h3>
+                  <p class="accent-text" style="color: #3A56E4; margin: 0; font-size: 12px; font-weight: 600; text-transform: uppercase;">Initiated</p>
+                </td>
+                <td align="center" width="33%" class="border-color" style="border-left: 1px solid #E5E7EB; border-right: 1px solid #E5E7EB;">
+                  <h3 class="text-main" style="color: #111827; margin: 0 0 5px 0; font-size: 24px; font-weight: 800;">100%</h3>
+                  <p class="accent-text" style="color: #3A56E4; margin: 0; font-size: 12px; font-weight: 600; text-transform: uppercase;">Committed</p>
+                </td>
+                <td align="center" width="33%">
+                  <h3 class="text-main" style="color: #111827; margin: 0 0 5px 0; font-size: 24px; font-weight: 800;">24/7</h3>
+                  <p class="accent-text" style="color: #3A56E4; margin: 0; font-size: 12px; font-weight: 600; text-transform: uppercase;">Support</p>
+                </td>
+              </tr>
+            </table>
+
+            <h2 class="text-main" style="color: #111827; font-size: 22px; margin: 0 0 25px 0; font-weight: 800; letter-spacing: -0.5px;">How We Work</h2>
+            <p class="text-muted" style="color: #4B5563; font-size: 15px; line-height: 1.6; margin: 0 0 25px 0;">
+              To ensure precision and excellence, we follow a rigorous 4-step framework. Here is what you can expect over the coming weeks:
+            </p>
+
+            <!-- STEPS / CARDS -->
+            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 35px;">
+              <!-- Step 1 & 2 -->
+              <tr>
+                <td align="center" valign="top" class="step-card" width="48%" style="padding-bottom: 20px;">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" class="card-bg border-color" style="background-color: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 8px; padding: 20px; text-align: left;">
+                    <tr>
+                      <td>
+                        <span class="accent-text" style="color: #3A56E4; font-size: 12px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: block;">01</span>
+                        <h4 class="text-main" style="color: #111827; margin: 0 0 10px 0; font-size: 16px;">Discovery & Strategy</h4>
+                        <p class="text-muted" style="color: #4B5563; margin: 0; font-size: 13px; line-height: 1.5;">We dive deep into your brand, target audience, and business goals to map out a winning blueprint.</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="4%" class="mobile-hidden"></td>
+                <td align="center" valign="top" class="step-card" width="48%" style="padding-bottom: 20px;">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" class="card-bg border-color" style="background-color: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 8px; padding: 20px; text-align: left;">
+                    <tr>
+                      <td>
+                        <span class="accent-text" style="color: #3A56E4; font-size: 12px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: block;">02</span>
+                        <h4 class="text-main" style="color: #111827; margin: 0 0 10px 0; font-size: 16px;">Cinematic Design</h4>
+                        <p class="text-muted" style="color: #4B5563; margin: 0; font-size: 13px; line-height: 1.5;">Translating strategy into visually stunning, high-converting interfaces that captivate your users.</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+              <!-- Step 3 & 4 -->
+              <tr>
+                <td align="center" valign="top" class="step-card" width="48%">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" class="card-bg border-color" style="background-color: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 8px; padding: 20px; text-align: left;">
+                    <tr>
+                      <td>
+                        <span class="accent-text" style="color: #3A56E4; font-size: 12px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: block;">03</span>
+                        <h4 class="text-main" style="color: #111827; margin: 0 0 10px 0; font-size: 16px;">Precision Engineering</h4>
+                        <p class="text-muted" style="color: #4B5563; margin: 0; font-size: 13px; line-height: 1.5;">Writing clean, robust code to build a scalable and lightning-fast digital experience.</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td width="4%" class="mobile-hidden"></td>
+                <td align="center" valign="top" class="step-card" width="48%">
+                  <table border="0" cellpadding="0" cellspacing="0" width="100%" class="card-bg border-color" style="background-color: #F9FAFB; border: 1px solid #E5E7EB; border-radius: 8px; padding: 20px; text-align: left;">
+                    <tr>
+                      <td>
+                        <span class="accent-text" style="color: #3A56E4; font-size: 12px; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: block;">04</span>
+                        <h4 class="text-main" style="color: #111827; margin: 0 0 10px 0; font-size: 16px;">Launch & Scale</h4>
+                        <p class="text-muted" style="color: #4B5563; margin: 0; font-size: 13px; line-height: 1.5;">Deploying your project to the world and providing ongoing support for continuous growth.</p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <h2 class="text-main" style="color: #111827; font-size: 20px; margin: 0 0 15px 0; font-weight: 800;">Your First Step</h2>
+            <p class="text-muted" style="color: #4B5563; font-size: 15px; line-height: 1.6; margin: 0 0 25px 0;">
+              To get the ball rolling, we need to schedule our official <strong>Discovery Kick-off call</strong>. Please click the button below to choose a time that works best for you.
+            </p>
+            
+            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left">
+                  <a href="#" target="_blank" class="btn">SCHEDULE KICK-OFF CALL</a>
+                </td>
+              </tr>
+            </table>
+
+            <p class="text-muted" style="color: #4B5563; font-size: 15px; line-height: 1.6; margin: 30px 0 0 0;">
+              If you have any immediate questions, feel free to reply directly to this email. We can't wait to get started!
+            </p>
+            <p class="text-muted" style="color: #4B5563; font-size: 15px; line-height: 1.6; margin: 20px 0 0 0;">
+              Best regards,<br>
+              <strong class="text-main" style="color: #111827;">The Engineering Team</strong>
+            </p>
+
+          </td>
+        </tr>
+
+        <!-- FOOTER -->
+        <tr>
+          <td align="center" class="footer-bg border-color" style="padding: 30px 40px; background-color: #F4F5F7; border-top: 1px solid #E5E7EB;">
+            <table border="0" cellpadding="0" cellspacing="0" width="100%">
+              <tr>
+                <td align="left" class="mobile-block text-muted" width="70%" style="color: #6B7280; font-size: 12px; line-height: 1.5;">
+                  <p style="margin: 0 0 5px 0;">&copy; 2026 Nexus Web Engineering. All rights reserved.</p>
+                  <p style="margin: 0;">100 Innovation Drive, Tech District, San Francisco, CA 94105</p>
+                </td>
+                <td align="right" class="mobile-block" width="30%">
+                  <a href="#" class="accent-text" style="color: #3A56E4; text-decoration: none; font-size: 12px; font-weight: 600; margin-left: 15px;">Client Portal</a>
+                  <a href="#" class="accent-text" style="color: #3A56E4; text-decoration: none; font-size: 12px; font-weight: 600; margin-left: 15px;">Support</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+      </table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
